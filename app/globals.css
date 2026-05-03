@@ -5,8 +5,8 @@
 @tailwind utilities;
 
 :root {
-  --bg: #fdfaf5;
-  --ink: #1a2318;
+  --bg: #f0f9ff;
+  --ink: #073568;
 }
 
 * {
@@ -26,23 +26,23 @@ body {
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center gap-2 bg-sage-600 text-white px-7 py-3.5 rounded-full font-medium hover:bg-sage-700 transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5;
+    @apply inline-flex items-center gap-2 bg-sky-600 text-white px-7 py-3.5 rounded-full font-medium hover:bg-sky-700 transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5;
   }
 
   .btn-outline {
-    @apply inline-flex items-center gap-2 border-2 border-sage-600 text-sage-700 px-7 py-3 rounded-full font-medium hover:bg-sage-600 hover:text-white transition-all duration-200;
+    @apply inline-flex items-center gap-2 border-2 border-sky-600 text-sky-700 px-7 py-3 rounded-full font-medium hover:bg-sky-600 hover:text-white transition-all duration-200;
   }
 
   .section-label {
-    @apply text-sage-500 text-sm font-semibold uppercase tracking-widest;
+    @apply text-sky-500 text-sm font-semibold uppercase tracking-widest;
   }
 
   .card {
-    @apply bg-white rounded-2xl p-6 shadow-sm border border-sage-100;
+    @apply bg-white rounded-2xl p-6 shadow-sm border border-sky-100;
   }
 
   .input-field {
-    @apply w-full bg-white border border-sage-200 rounded-xl px-4 py-3 text-sage-900 placeholder-sage-300 focus:outline-none focus:border-sage-500 focus:ring-2 focus:ring-sage-100 transition-all;
+    @apply w-full bg-white border border-sky-200 rounded-xl px-4 py-3 text-sky-900 placeholder-sky-300 focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100 transition-all;
   }
 }
 

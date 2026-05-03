@@ -60,8 +60,8 @@ export default function Home() {
       <section className="relative min-h-screen flex items-center pt-16 overflow-hidden">
         {/* Background decoration */}
         <div className="absolute inset-0 -z-10">
-          <div className="absolute top-20 right-0 w-[600px] h-[600px] bg-sage-100 rounded-full opacity-40 translate-x-1/3 -translate-y-1/4" />
-          <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-sand-100 rounded-full opacity-30 -translate-x-1/3 translate-y-1/4" />
+          <div className="absolute top-20 right-0 w-[600px] h-[600px] bg-sky-100 rounded-full opacity-40 translate-x-1/3 -translate-y-1/4" />
+          <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-mist-100 rounded-full opacity-30 -translate-x-1/3 translate-y-1/4" />
         </div>
 
         <div className="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-16 items-center">
@@ -69,12 +69,12 @@ export default function Home() {
             <span className="section-label block mb-6">
               Your Journey Starts Here
             </span>
-            <h1 className="font-display text-5xl md:text-6xl font-bold text-sage-900 leading-tight mb-6">
+            <h1 className="font-display text-5xl md:text-6xl font-bold text-sky-900 leading-tight mb-6">
               Your Path to{' '}
-              <span className="italic text-sage-500">Studying &</span> Living
+              <span className="italic text-sky-500">Studying &</span> Living
               Abroad
             </h1>
-            <p className="text-sage-600 text-lg leading-relaxed mb-10 max-w-lg">
+            <p className="text-sky-600 text-lg leading-relaxed mb-10 max-w-lg">
               Navigating visa applications, university admissions, and
               international travel can be overwhelming. I guide you through
               every step — clearly, personally, and successfully.
@@ -91,16 +91,16 @@ export default function Home() {
 
           {/* Visual card */}
           <div className="relative">
-            <div className="bg-white rounded-3xl p-8 shadow-xl border border-sage-100">
+            <div className="bg-white rounded-3xl p-8 shadow-xl border border-sky-100">
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-10 h-10 bg-sage-100 rounded-xl flex items-center justify-center text-xl">
+                <div className="w-10 h-10 bg-sky-100 rounded-xl flex items-center justify-center text-xl">
                   🌍
                 </div>
                 <div>
-                  <p className="font-semibold text-sage-900 text-sm">
+                  <p className="font-semibold text-sky-900 text-sm">
                     Application Tracker
                   </p>
-                  <p className="text-sage-400 text-xs">
+                  <p className="text-sky-400 text-xs">
                     Your journey at a glance
                   </p>
                 </div>
@@ -113,15 +113,15 @@ export default function Home() {
               ].map((item) => (
                 <div
                   key={item.label}
-                  className="flex items-center gap-3 py-3 border-b border-sage-50 last:border-0"
+                  className="flex items-center gap-3 py-3 border-b border-sky-50 last:border-0"
                 >
                   <div
                     className={`w-5 h-5 rounded-full flex-shrink-0 ${
                       item.status === 'done'
-                        ? 'bg-sage-500 flex items-center justify-center'
+                        ? 'bg-sky-500 flex items-center justify-center'
                         : item.status === 'active'
-                          ? 'bg-sand-400 flex items-center justify-center'
-                          : 'border-2 border-sage-200'
+                          ? 'bg-mist-400 flex items-center justify-center'
+                          : 'border-2 border-sky-200'
                     }`}
                   >
                     {item.status === 'done' && (
@@ -134,8 +134,8 @@ export default function Home() {
                   <span
                     className={`text-sm ${
                       item.status === 'done'
-                        ? 'text-sage-500 line-through'
-                        : 'text-sage-800 font-medium'
+                        ? 'text-sky-500 line-through'
+                        : 'text-sky-800 font-medium'
                     }`}
                   >
                     {item.label}
@@ -144,7 +144,7 @@ export default function Home() {
               ))}
             </div>
             {/* Floating badge */}
-            <div className="absolute -bottom-4 -left-4 bg-sage-600 text-white rounded-2xl px-4 py-3 shadow-lg">
+            <div className="absolute -bottom-4 -left-4 bg-sky-600 text-white rounded-2xl px-4 py-3 shadow-lg">
               <p className="text-xs opacity-75">Success rate</p>
               <p className="font-bold text-xl">95%</p>
             </div>
@@ -153,7 +153,7 @@ export default function Home() {
       </section>
 
       {/* Stats */}
-      <section className="bg-sage-800 py-14">
+      <section className="bg-sky-800 py-14">
         <div className="max-w-6xl mx-auto px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {stats.map((stat) => (
@@ -161,7 +161,7 @@ export default function Home() {
                 <p className="font-display text-4xl font-bold text-white mb-1">
                   {stat.value}
                 </p>
-                <p className="text-sage-300 text-sm">{stat.label}</p>
+                <p className="text-sky-300 text-sm">{stat.label}</p>
               </div>
             ))}
           </div>
@@ -172,7 +172,7 @@ export default function Home() {
       <section className="py-24 max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
           <span className="section-label block mb-3">What I Offer</span>
-          <h2 className="font-display text-4xl font-bold text-sage-900">
+          <h2 className="font-display text-4xl font-bold text-sky-900">
             Comprehensive Support at Every Step
           </h2>
         </div>
@@ -183,19 +183,19 @@ export default function Home() {
               className="card hover:shadow-md transition-shadow group"
             >
               <div className="text-3xl mb-4">{s.icon}</div>
-              <h3 className="font-semibold text-sage-900 mb-2">{s.title}</h3>
-              <p className="text-sage-500 text-sm leading-relaxed">{s.desc}</p>
+              <h3 className="font-semibold text-sky-900 mb-2">{s.title}</h3>
+              <p className="text-sky-500 text-sm leading-relaxed">{s.desc}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* How it Works */}
-      <section className="py-24 bg-sage-50">
+      <section className="py-24 bg-sky-50">
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-16">
             <span className="section-label block mb-3">The Process</span>
-            <h2 className="font-display text-4xl font-bold text-sage-900">
+            <h2 className="font-display text-4xl font-bold text-sky-900">
               Simple Steps to Get Started
             </h2>
           </div>
@@ -203,16 +203,16 @@ export default function Home() {
             {steps.map((step, i) => (
               <div key={step.num} className="relative">
                 {i < steps.length - 1 && (
-                  <div className="hidden md:block absolute top-5 left-[60%] w-full h-px bg-sage-200 z-0" />
+                  <div className="hidden md:block absolute top-5 left-[60%] w-full h-px bg-sky-200 z-0" />
                 )}
                 <div className="relative z-10">
-                  <div className="w-10 h-10 bg-sage-600 text-white rounded-full flex items-center justify-center text-sm font-bold mb-4">
+                  <div className="w-10 h-10 bg-sky-600 text-white rounded-full flex items-center justify-center text-sm font-bold mb-4">
                     {step.num}
                   </div>
-                  <h3 className="font-semibold text-sage-900 mb-2">
+                  <h3 className="font-semibold text-sky-900 mb-2">
                     {step.title}
                   </h3>
-                  <p className="text-sage-500 text-sm leading-relaxed">
+                  <p className="text-sky-500 text-sm leading-relaxed">
                     {step.desc}
                   </p>
                 </div>
@@ -224,20 +224,20 @@ export default function Home() {
 
       {/* CTA */}
       <section className="py-24 max-w-6xl mx-auto px-6 text-center">
-        <div className="bg-gradient-to-br from-sage-700 to-sage-900 rounded-3xl p-16 text-white">
-          <span className="text-sage-300 text-sm font-semibold uppercase tracking-widest block mb-4">
+        <div className="bg-gradient-to-br from-sky-700 to-sky-900 rounded-3xl p-16 text-white">
+          <span className="text-sky-300 text-sm font-semibold uppercase tracking-widest block mb-4">
             Ready to Begin?
           </span>
           <h2 className="font-display text-4xl font-bold mb-6">
             Take the First Step Today
           </h2>
-          <p className="text-sage-300 text-lg max-w-xl mx-auto mb-10">
+          <p className="text-sky-300 text-lg max-w-xl mx-auto mb-10">
             Fill out your application, submit your documents, and I'll
             personally review everything and get back to you within 48 hours.
           </p>
           <Link
             href="/apply"
-            className="inline-flex items-center gap-2 bg-white text-sage-800 px-8 py-4 rounded-full font-semibold hover:bg-sage-50 transition-colors shadow-xl"
+            className="inline-flex items-center gap-2 bg-white text-sky-800 px-8 py-4 rounded-full font-semibold hover:bg-sky-50 transition-colors shadow-xl"
           >
             Apply Now — It's Free →
           </Link>

@@ -71,10 +71,10 @@ export default function ServicesPage() {
       {/* Header */}
       <section className="pt-32 pb-16 max-w-6xl mx-auto px-6 text-center">
         <span className="section-label block mb-4">Services</span>
-        <h1 className="font-display text-5xl font-bold text-sage-900 mb-6">
+        <h1 className="font-display text-5xl font-bold text-sky-900 mb-6">
           How I Help You Get There
         </h1>
-        <p className="text-sage-500 text-lg max-w-2xl mx-auto">
+        <p className="text-sky-500 text-lg max-w-2xl mx-auto">
           Whether you're applying to study at a university abroad or planning an
           international move, I provide hands-on guidance tailored to your
           specific situation.
@@ -86,10 +86,10 @@ export default function ServicesPage() {
         <div className="grid md:grid-cols-2 gap-16 items-start">
           <div>
             <span className="section-label block mb-3">Track 01</span>
-            <h2 className="font-display text-4xl font-bold text-sage-900 mb-4">
+            <h2 className="font-display text-4xl font-bold text-sky-900 mb-4">
               Study Abroad
             </h2>
-            <p className="text-sage-500 leading-relaxed mb-8">
+            <p className="text-sky-500 leading-relaxed mb-8">
               From selecting the right university to arriving on campus — I
               handle the complexity so you can focus on what matters: your
               education.
@@ -102,18 +102,18 @@ export default function ServicesPage() {
             {studySteps.map((step, i) => (
               <div key={step.title} className="flex gap-5 pb-6 relative">
                 <div className="flex flex-col items-center flex-shrink-0">
-                  <div className="w-8 h-8 bg-sage-600 rounded-full text-white text-xs font-bold flex items-center justify-center">
+                  <div className="w-8 h-8 bg-sky-600 rounded-full text-white text-xs font-bold flex items-center justify-center">
                     {i + 1}
                   </div>
                   {i < studySteps.length - 1 && (
-                    <div className="w-px flex-1 bg-sage-200 mt-2" />
+                    <div className="w-px flex-1 bg-sky-200 mt-2" />
                   )}
                 </div>
                 <div className="pb-6">
-                  <h3 className="font-semibold text-sage-900 mb-1">
+                  <h3 className="font-semibold text-sky-900 mb-1">
                     {step.title}
                   </h3>
-                  <p className="text-sage-500 text-sm leading-relaxed">
+                  <p className="text-sky-500 text-sm leading-relaxed">
                     {step.desc}
                   </p>
                 </div>
@@ -125,7 +125,7 @@ export default function ServicesPage() {
 
       {/* Divider */}
       <div className="max-w-6xl mx-auto px-6">
-        <div className="border-t border-sage-100" />
+        <div className="border-t border-sky-100" />
       </div>
 
       {/* Travel & Relocation */}
@@ -133,10 +133,10 @@ export default function ServicesPage() {
         <div className="grid md:grid-cols-2 gap-16 items-start">
           <div className="md:order-2">
             <span className="section-label block mb-3">Track 02</span>
-            <h2 className="font-display text-4xl font-bold text-sage-900 mb-4">
+            <h2 className="font-display text-4xl font-bold text-sky-900 mb-4">
               Travel & Relocation
             </h2>
-            <p className="text-sage-500 leading-relaxed mb-8">
+            <p className="text-sky-500 leading-relaxed mb-8">
               Planning to move, work remotely, or travel long-term? I'll make
               sure your visa application is complete, correct, and submitted on
               time.
@@ -149,18 +149,18 @@ export default function ServicesPage() {
             {travelSteps.map((step, i) => (
               <div key={step.title} className="flex gap-5 pb-6 relative">
                 <div className="flex flex-col items-center flex-shrink-0">
-                  <div className="w-8 h-8 bg-sand-500 rounded-full text-white text-xs font-bold flex items-center justify-center">
+                  <div className="w-8 h-8 bg-mist-500 rounded-full text-white text-xs font-bold flex items-center justify-center">
                     {i + 1}
                   </div>
                   {i < travelSteps.length - 1 && (
-                    <div className="w-px flex-1 bg-sand-200 mt-2" />
+                    <div className="w-px flex-1 bg-mist-200 mt-2" />
                   )}
                 </div>
                 <div className="pb-6">
-                  <h3 className="font-semibold text-sage-900 mb-1">
+                  <h3 className="font-semibold text-sky-900 mb-1">
                     {step.title}
                   </h3>
-                  <p className="text-sage-500 text-sm leading-relaxed">
+                  <p className="text-sky-500 text-sm leading-relaxed">
                     {step.desc}
                   </p>
                 </div>
@@ -171,19 +171,19 @@ export default function ServicesPage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-20 bg-sage-50">
+      <section className="py-20 bg-sky-50">
         <div className="max-w-3xl mx-auto px-6">
           <div className="text-center mb-12">
             <span className="section-label block mb-3">FAQ</span>
-            <h2 className="font-display text-4xl font-bold text-sage-900">
+            <h2 className="font-display text-4xl font-bold text-sky-900">
               Common Questions
             </h2>
           </div>
           <div className="space-y-4">
             {faqs.map((faq) => (
               <div key={faq.q} className="card">
-                <h3 className="font-semibold text-sage-900 mb-2">{faq.q}</h3>
-                <p className="text-sage-500 text-sm leading-relaxed">{faq.a}</p>
+                <h3 className="font-semibold text-sky-900 mb-2">{faq.q}</h3>
+                <p className="text-sky-500 text-sm leading-relaxed">{faq.a}</p>
               </div>
             ))}
           </div>
@@ -192,10 +192,10 @@ export default function ServicesPage() {
 
       {/* Bottom CTA */}
       <section className="py-20 text-center max-w-2xl mx-auto px-6">
-        <h2 className="font-display text-3xl font-bold text-sage-900 mb-4">
+        <h2 className="font-display text-3xl font-bold text-sky-900 mb-4">
           Ready to Get Started?
         </h2>
-        <p className="text-sage-500 mb-8">
+        <p className="text-sky-500 mb-8">
           Submit your application in under 10 minutes. I'll review it personally
           and follow up within 48 hours.
         </p>
